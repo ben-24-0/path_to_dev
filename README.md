@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0643-maximum-average-subarray-i](https://github.com/ben-24-0/path_to_dev/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/ben-24-0/path_to_dev/tree/master/0739-daily-temperatures) |
 | [0907-koko-eating-bananas](https://github.com/ben-24-0/path_to_dev/tree/master/0907-koko-eating-bananas) |
+| [0977-squares-of-a-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ben-24-0/path_to_dev/tree/main/LeetCode/Medium/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/ben-24-0/path_to_dev/tree/master/1538-maximum-points-you-can-obtain-from-cards) |
 | [1802-number-of-students-unable-to-eat-lunch](https://github.com/ben-24-0/path_to_dev/tree/master/1802-number-of-students-unable-to-eat-lunch) |
@@ -43,11 +44,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0344-reverse-string](https://github.com/ben-24-0/path_to_dev/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/ben-24-0/path_to_dev/tree/master/0443-string-compression) |
 | [0874-backspace-string-compare](https://github.com/ben-24-0/path_to_dev/tree/master/0874-backspace-string-compare) |
+| [0977-squares-of-a-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/ben-24-0/path_to_dev/tree/master/0217-contains-duplicate) |
+| [0977-squares-of-a-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
