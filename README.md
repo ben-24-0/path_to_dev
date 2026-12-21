@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ben-24-0/path_to_dev/tree/main/LeetCode/Easy/0001-two-sum/) | Easy |
+| [0016-3sum-closest](https://github.com/ben-24-0/path_to_dev/tree/master/0016-3sum-closest) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/ben-24-0/path_to_dev/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0088-merge-sorted-array) |
@@ -37,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/ben-24-0/path_to_dev/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/ben-24-0/path_to_dev/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/ben-24-0/path_to_dev/tree/master/0141-linked-list-cycle) |
@@ -48,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/ben-24-0/path_to_dev/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/ben-24-0/path_to_dev/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0977-squares-of-a-sorted-array) |
