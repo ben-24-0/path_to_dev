@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0141-linked-list-cycle](https://github.com/ben-24-0/path_to_dev/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/ben-24-0/path_to_dev/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/ben-24-0/path_to_dev/tree/master/0496-next-greater-element-i) |
+| [0567-permutation-in-string](https://github.com/ben-24-0/path_to_dev/tree/master/0567-permutation-in-string) |
 | [1890-sum-of-beauty-of-all-substrings](https://github.com/ben-24-0/path_to_dev/tree/master/1890-sum-of-beauty-of-all-substrings) |
 ## Two Pointers
 |  |
@@ -46,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ben-24-0/path_to_dev/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/ben-24-0/path_to_dev/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/ben-24-0/path_to_dev/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/ben-24-0/path_to_dev/tree/master/0567-permutation-in-string) |
 | [0874-backspace-string-compare](https://github.com/ben-24-0/path_to_dev/tree/master/0874-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/ben-24-0/path_to_dev/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -63,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0125-valid-palindrome](https://github.com/ben-24-0/path_to_dev/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/ben-24-0/path_to_dev/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/ben-24-0/path_to_dev/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/ben-24-0/path_to_dev/tree/master/0567-permutation-in-string) |
 | [0812-rotate-string](https://github.com/ben-24-0/path_to_dev/tree/master/0812-rotate-string) |
 | [0874-backspace-string-compare](https://github.com/ben-24-0/path_to_dev/tree/master/0874-backspace-string-compare) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/ben-24-0/path_to_dev/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -71,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/ben-24-0/path_to_dev/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/ben-24-0/path_to_dev/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/ben-24-0/path_to_dev/tree/master/0713-subarray-product-less-than-k) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/ben-24-0/path_to_dev/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
