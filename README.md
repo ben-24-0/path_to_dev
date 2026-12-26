@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/ben-24-0/path_to_dev/tree/main/LeetCode/Medium/0007-reverse-integer/) | Medium |
+| [0202-happy-number](https://github.com/ben-24-0/path_to_dev/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/ben-24-0/path_to_dev/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/ben-24-0/path_to_dev/tree/master/0292-nim-game) |
 ## Array
@@ -34,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/ben-24-0/path_to_dev/tree/main/LeetCode/Easy/0001-two-sum/) | Easy |
 | [0141-linked-list-cycle](https://github.com/ben-24-0/path_to_dev/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ben-24-0/path_to_dev/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/ben-24-0/path_to_dev/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ben-24-0/path_to_dev/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/ben-24-0/path_to_dev/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/ben-24-0/path_to_dev/tree/master/0567-permutation-in-string) |
@@ -47,6 +49,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0141-linked-list-cycle](https://github.com/ben-24-0/path_to_dev/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ben-24-0/path_to_dev/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ben-24-0/path_to_dev/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/ben-24-0/path_to_dev/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/ben-24-0/path_to_dev/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/ben-24-0/path_to_dev/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/ben-24-0/path_to_dev/tree/master/0567-permutation-in-string) |
@@ -149,4 +152,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/ben-24-0/path_to_dev/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/ben-24-0/path_to_dev/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
